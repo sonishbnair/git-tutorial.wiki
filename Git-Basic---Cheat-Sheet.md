@@ -48,6 +48,15 @@ After adding changes to staging area and committing the changes with comment, ru
 It is recommend to pull the changes from remote server before pushing the changes to server if multiple people are working on same project.       
 `git push origin <branch>`
 
+### Merge changes to master branch.    
+Follow below steps to merge the feature changes to master branch.
+* Push the latest feature changes to remote server.
+* Checkout local master branch.
+* Pull master branch from remote server.
+* Merge feature branch change to master. `git merge <feature-branch>`.
+* Push the master branch to remote server.
+
+
 ### To get the log from current branch.        
 `git log`  -> this print log details about all local commit made to the branch
  
