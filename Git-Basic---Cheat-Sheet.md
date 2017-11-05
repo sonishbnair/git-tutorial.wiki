@@ -10,7 +10,7 @@ This will create a ".git" directory in the current directory. By removing .git d
 `git status`
 
 # Create a set of files/directories which don't want git to track
-For that we can add a "gitignore" file and add the list files/directories which don't want git to track
+For that we can add a "gitignore" file and add the list files/directories which don't want git to track. A sample file below.
 `.xmls`
 `.xmls-bulk`
 
