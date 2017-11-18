@@ -1,0 +1,26 @@
+# Git - Tackle common git mistakes
+
+## Fix wrong commit message      
+`git commit --amend -m "new commit message"`
+This will update the commit message, commit log will show previous commit message is updated. But this will update the commit history as well, _this method is not recommended when a project is modified by multiple people._
+
+## Overwrite/exclude local changes     
+Best way to do this is by doing `git checkout <filename>`
+
+## Reset current branch to one of previous check in.     
+You did multiple check in to a branch, want to go back to a specific check in, follow below steps.
+1. Get the check in ID from git log which to reset. `git log` , and grab the check in ID
+2. Run git reset, which have 3 options       
+   a. Default reset -        
+   b. Soft reset - reset to specified previous check in, keep the recent changes in staging area, so you can do another  check in with those changes.          
+      `git reset --soft <check_in_ID>`             
+   c. Hard reset        
+
+## Add file to recent check in.            
+To add left out file to recent check in, after this git log shows new files are part of single check in, but this will be updated in history.
+1. add file to staging area (`git add <filename>`)
+2. amend the commit `git commit --amend`
+
+
+
+
