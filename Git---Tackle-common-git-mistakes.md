@@ -23,6 +23,13 @@ To add left out file to recent check in, after this git log shows new files are 
 1. add file to staging area (`git add <filename>`)
 2. amend the commit `git commit --amend`
 
+## Move one of the recent commit from one branch to another branch.       
+Lets say you have two branches (BranchA and BranchB) in a project and you accidentally checked in to a BranchB and want to move that check in to BranchA. Follow below steps to do this by git using cherry-pick.      
+1. Get check_in_id which you want to move from BranchB, use `git log`       
+2. Checkout BranchA. `git checkout BranchA`        
+3. Run following command to move the check in to Branch, `git cherry-pick <check_in_id>`       
+
+
 
 
 
