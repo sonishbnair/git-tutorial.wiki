@@ -11,10 +11,12 @@ Best way to do this is by doing `git checkout <filename>`
 You did multiple check in to a branch, want to go back to a specific check in, follow below steps.
 1. Get the check in ID from git log which to reset. `git log` , and grab the check in ID
 2. Run git reset, which have 3 options       
-   a. Default reset -        
-   b. Soft reset - reset to specified previous check in, keep the recent changes in staging area, so you can do another  check in with those changes.          
+   a. **Default reset** -reset to specified previous check in, **keep the recent changes in working directory**, so you can do another  check in with those changes.       
+      `git reset <check_in_ID>`       
+   b. **Soft reset** - reset to specified previous check in, **keep the recent changes in staging area**, so you can do another  check in with those changes.          
       `git reset --soft <check_in_ID>`             
-   c. Hard reset        
+   c. **Hard reset** - reset to specified previous check in, **discard all the recent changes**        
+      `git reset --hard <check_in_ID>`       
 
 ## Add file to recent check in.            
 To add left out file to recent check in, after this git log shows new files are part of single check in, but this will be updated in history.
