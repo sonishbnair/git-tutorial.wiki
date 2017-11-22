@@ -65,8 +65,8 @@ Follow below steps to merge the feature changes to master branch.
 `git config --global user.email ""`     
 
 ### Remove file from remote repo
-Following command help to remove file from remote repo once local file is deleted.
+Following command help to remove file from remote repo once local file is deleted.       
 `git rm <filename`>
 
-### Remove file from local repo and keep local copy
+### Remove file from local repo and keep local copy.      
 `git rm --cached <filename>`
