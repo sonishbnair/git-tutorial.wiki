@@ -70,3 +70,21 @@ Following command help to remove file from remote repo once local file is delete
 
 ### Remove file from local repo and keep local copy.      
 `git rm --cached <filename>`
+
+### Best way to switch between branches without loosing the changes (`**stash**`)     
+[YoTube - https://youtu.be/KLEDKgMmbBI](https://youtu.be/KLEDKgMmbBI)
+
+## Want to save local changes in branch before switching to another branch.     
+`git stash save "<comment>"`       
+
+## List all stashed changes in current branch.            
+`git stash list` - This list all stashed changes, each will have a stash ID.     
+
+## Bring a stashed change without deleting stashes.       
+`git stash apply <stash_id>`  - stash_id can be found from stash list along with stash comment.     
+
+## Bring a stashed change by deleting stashes.    
+`git stash pop` - Bring latest stashed change to current branch and this will delete the latest stash from the list.
+
+## Drop a stashed change from stash list.      
+`git stash drop <stash_id>`
