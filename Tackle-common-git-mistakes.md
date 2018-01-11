@@ -38,7 +38,7 @@ This give a brief snippet on what are the recent git action made on the reposito
 ## Revert earlier git commit (Best practice)
 If you want to go back to previous commit, you are working on a project which multiple people are working and they checkout your previous changes. It is recommended to use git revert so everybody see that you made changes to your previous check in. User `git revert <check_in_id>`, this creates a new git log in the project and git history.
 
-## Revert earlier git tag from local and remote.        
+## Delete git tag from local and remote.        
 `git tag -d tagname` to delete tag from local.                
 `git push --delete origin tagname` from same branch to delete remote tag.                  
 
