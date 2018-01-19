@@ -1,4 +1,4 @@
-Additional git difftool DiffMerge this gives a GUI perspective of the difference in code. Please find the screenshot below.
+git difftool DiffMerge, this gives a GUI perspective of the difference in code. Please find the screenshot below.
 
 ![](git-tutorial/gitdiff_tool.png)
 
