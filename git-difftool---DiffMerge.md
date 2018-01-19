@@ -1,0 +1,5 @@
+Additional git difftool DiffMerge this gives a GUI perspective of the difference in code. Please find the screenshot below.
+
+
+## Setup step 
+https://sourcegear.com/diffmerge/webhelp/sec__git__linux.html
