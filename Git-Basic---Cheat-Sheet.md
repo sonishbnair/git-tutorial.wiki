@@ -34,7 +34,9 @@ For that we can add a _"gitignore" _file and add the list files/directories whic
 While commit we add changes with comments.      
 `git commit -m "Commit comment"`
 
-### Create a new branch in local
+### Create a new branch in local           
+`git checkout -b <new_branch_name>`       
+This create a new branch and checkout the same
 
 ### Get git repo remote details     
 `git remote -v`  -> this print the remote got repo details with URL.
