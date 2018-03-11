@@ -38,6 +38,11 @@ While commit we add changes with comments.
 `git checkout -b <new_branch_name>`       
 This create a new branch and checkout the same
 
+### Checkout remote branch
+First `git fetch` , will fetch all remote branches.     
+Then `git checkout <branch> <remote-branch>`.       
+Make sure in correct branch, then `git pull`.         
+
 ### Get git repo remote details     
 `git remote -v`  -> this print the remote got repo details with URL.
 
